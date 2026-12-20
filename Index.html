@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graduation Balada | Balada Cerita Price List</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter (Modern Neo-Grotesque / Helvetica style) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Helvetica Neue"', 'Helvetica', 'Inter', 'Arial', 'sans-serif'],
+                        serif: ['"Helvetica Neue"', 'Helvetica', 'Inter', 'Arial', 'sans-serif'],
+                    },
+                    colors: {
+                        balada: {
+                            50: '#fdf2f4',
+                            100: '#fbe6ea',
+                            200: '#f5cfd7',
+                            300: '#e9a6b5',
+                            400: '#d8728a',
+                            500: '#bf4464',
+                            600: '#9e2647',
+                            700: '#7f1d3a',
+                            800: '#5e1429',
+                            900: '#3f0b1a',
+                            950: '#24050d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-[#24050d] via-[#4a0e1f] to-[#1a0309] text-balada-50 font-sans antialiased selection:bg-balada-300 selection:text-balada-950 min-h-screen">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#24050d]/80 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-9 h-9 rounded-full bg-white text-balada-950 flex items-center justify-center font-black text-lg group-hover:bg-balada-200 transition-colors">
+                        B
+                    </div>
+                    <div class="flex flex-col leading-none">
+                        <span class="font-extrabold text-lg tracking-wider text-white">BALADA</span>
+                        <span class="text-[10px] tracking-[0.3em] text-balada-200 uppercase font-semibold">Cerita</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-balada-100">
+                    <a href="#paket" class="hover:text-white transition-colors">Paket Foto & Video</a>
+                    <a href="#additional" class="hover:text-white transition-colors">Additional</a>
+                    <a href="#ketentuan" class="hover:text-white transition-colors">Ketentuan & Alur</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <button onclick="openBookingModal('Konsultasi Umum')" class="inline-flex items-center gap-2 bg-white hover:bg-balada-100 text-balada-950 text-xs sm:text-sm font-bold px-4 py-2.5 sm:px-5 rounded-full transition-all shadow-md hover:shadow-lg active:scale-95">
+                    <span>Booking Sekarang</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 right-0 -mr-20 w-80 h-80 bg-balada-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 w-96 h-96 bg-rose-900/30 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-balada-100 text-xs font-bold tracking-widest uppercase mb-6">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-balada-200"></i>
+                        <span>Price List Resmi</span>
+                    </div>
+                    <h1 class="font-black text-4xl sm:text-5xl lg:text-6xl text-white leading-[1.1] tracking-tight mb-6 uppercase">
+                        Abadikan Momen <span class="text-balada-300">Wisuda</span> Penuh Makna.
+                    </h1>
+                    <p class="text-base sm:text-lg text-balada-100/90 leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8 font-normal">
+                        Setiap pencapaian layak dikenang dengan tegas dan berkelas. Mari berhubung dan bercerita bersama <strong class="text-white font-bold">Balada Cerita</strong> melalui potret personal, keluarga, hingga grup terbaikmu.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#paket" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-balada-100 text-balada-950 font-bold px-7 py-3.5 rounded-full transition-all shadow-lg hover:shadow-xl">
+                            <span>Lihat Daftar Paket</span>
+                            <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#ketentuan" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/25 backdrop-blur-sm font-semibold px-7 py-3.5 rounded-full transition-all">
+                            <i data-lucide="info" class="w-4 h-4 text-balada-200"></i>
+                            <span>Alur & Ketentuan</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Card -->
+                <div class="lg:col-span-5 relative">
+                    <a href="https://www.instagram.com/baladaceritaa/" target="_blank" rel="noopener noreferrer" class="block relative rounded-3xl overflow-hidden shadow-2xl border border-white/20 aspect-[4/5] max-w-sm mx-auto bg-balada-950 group cursor-pointer transition-transform duration-300 hover:scale-[1.02]">
+                        <!-- Slideshow / Kolase Fade In & Fade Out -->
+                        <div id="hero-slideshow" class="relative w-full h-full">
+                            <img src="https://drive.google.com/thumbnail?id=1DV4OHkx-x-HpbXtEhTYOmiYOIi286zcX&sz=w1000" 
+                                 onerror="this.src='https://placehold.co/600x750/3f0b1a/fbe6ea?text=Graduation+Balada+1'"
+                                 alt="Graduation Portrait 1" 
+                                 class="hero-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out opacity-100">
+                            <img src="https://drive.google.com/thumbnail?id=1FWNSADRhCM8tjVrY3saw9iQU0BO-zeMB&sz=w1000" 
+                                 onerror="this.src='https://placehold.co/600x750/3f0b1a/fbe6ea?text=Graduation+Balada+2'"
+                                 alt="Graduation Portrait 2" 
+                                 class="hero-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out opacity-0">
+                            <img src="https://drive.google.com/thumbnail?id=10cpaPuP7fCX5CF0h3P-S2FGR4Qpyln96&sz=w1000" 
+                                 onerror="this.src='https://placehold.co/600x750/3f0b1a/fbe6ea?text=Graduation+Balada+3'"
+                                 alt="Graduation Portrait 3" 
+                                 class="hero-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out opacity-0">
+                            <img src="https://drive.google.com/thumbnail?id=1Z6mw3uwzcXAc9t1QS6BRgju71atFe5tx&sz=w1000" 
+                                 onerror="this.src='https://placehold.co/600x750/3f0b1a/fbe6ea?text=Graduation+Balada+4'"
+                                 alt="Graduation Portrait 4" 
+                                 class="hero-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out opacity-0">
+                            <img src="https://drive.google.com/thumbnail?id=1B1NbnJQvcdZSJLLrYkc-rtO_uQ_wUYLl&sz=w1000" 
+                                 onerror="this.src='https://placehold.co/600x750/3f0b1a/fbe6ea?text=Graduation+Balada+5'"
+                                 alt="Graduation Portrait 5" 
+                                 class="hero-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out opacity-0">
+                            <img src="https://drive.google.com/thumbnail?id=1DEMatTn145dmlukomNJNOW7kzrDA32AC&sz=w1000" 
+                                 onerror="this.src='https://placehold.co/600x750/3f0b1a/fbe6ea?text=Graduation+Balada+6'"
+                                 alt="Graduation Portrait 6" 
+                                 class="hero-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out opacity-0">
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#1a0309]/90 via-transparent to-transparent pointer-events-none"></div>
+                        <div class="absolute bottom-6 left-6 right-6 text-white">
+                            <p class="font-extrabold text-xl tracking-wide uppercase mb-1 flex items-center gap-2">
+                                Graduation Balada
+                                <i data-lucide="instagram" class="w-4 h-4 text-balada-300 group-hover:text-white transition-colors"></i>
+                            </p>
+                            <p class="text-xs text-balada-200 font-semibold tracking-widest uppercase">Personal • Family • Group • Video</p>
+                        </div>
+                    </a>
+                    <!-- Floating Badge -->
+                    <div class="hidden sm:flex items-center gap-3 absolute -bottom-4 -left-4 bg-[#2e0713]/90 backdrop-blur-md p-3.5 rounded-2xl shadow-xl border border-white/15 pointer-events-none">
+                        <div class="text-left">
+                            <p class="text-xs text-balada-200 font-medium">Semua Paket Termasuk</p>
+                            <p class="text-sm font-bold text-white uppercase tracking-wide">Unlimited Shoots</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Price List Packages Section -->
+    <section id="paket" class="py-20 bg-black/20 backdrop-blur-sm border-y border-white/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold tracking-[0.25em] text-balada-300 uppercase">Price List</span>
+                <h2 class="font-black text-3xl sm:text-4xl text-white tracking-tight uppercase mt-2 mb-4">Pilih Paket Wisuda Kamu</h2>
+                <p class="text-balada-100/80 text-sm sm:text-base">Semua soft file original akan dikirimkan lengkap melalui Google Drive.</p>
+            </div>
+
+            <!-- Interactive Category Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-12" role="tablist">
+                <button onclick="switchTab('personal')" id="tab-personal" class="tab-btn px-6 py-2.5 rounded-full text-sm font-bold uppercase tracking-wider transition-all bg-white text-balada-950 shadow-md">
+                    Personal
+                </button>
+                <button onclick="switchTab('family')" id="tab-family" class="tab-btn px-6 py-2.5 rounded-full text-sm font-bold uppercase tracking-wider transition-all bg-white/10 text-balada-100 hover:bg-white/20 border border-white/10">
+                    Family
+                </button>
+                <button onclick="switchTab('group')" id="tab-group" class="tab-btn px-6 py-2.5 rounded-full text-sm font-bold uppercase tracking-wider transition-all bg-white/10 text-balada-100 hover:bg-white/20 border border-white/10">
+                    Group
+                </button>
+                <button onclick="switchTab('video')" id="tab-video" class="tab-btn px-6 py-2.5 rounded-full text-sm font-bold uppercase tracking-wider transition-all bg-white/10 text-balada-100 hover:bg-white/20 border border-white/10">
+                    Video
+                </button>
+            </div>
+
+            <!-- Packages Grid -->
+            <div id="packages-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Content will be injected dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services Section -->
+    <section id="additional" class="py-20 bg-transparent">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold tracking-[0.25em] text-balada-300 uppercase">Tambahan Layanan</span>
+                <h2 class="font-black text-3xl sm:text-4xl text-white tracking-tight uppercase mt-2">Additional</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                <!-- Item 1 -->
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/15 hover:bg-white/15 transition-all flex items-center justify-between gap-4">
+                    <div class="flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-white/15 text-white flex items-center justify-center shrink-0">
+                            <i data-lucide="user-plus" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white uppercase tracking-wide text-sm">Extra Person</h3>
+                            <p class="text-xs text-balada-200 mt-0.5">Group Only</p>
+                        </div>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <span class="font-black text-lg text-white">IDR 80K</span>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/15 hover:bg-white/15 transition-all flex items-center justify-between gap-4">
+                    <div class="flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-white/15 text-white flex items-center justify-center shrink-0">
+                            <i data-lucide="clock" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white uppercase tracking-wide text-sm">Extra Time</h3>
+                            <p class="text-xs text-balada-200 mt-0.5">Personal / Couple</p>
+                        </div>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <span class="font-black text-lg text-white">IDR 100K</span>
+                        <p class="text-[11px] text-balada-200">/ 30 Menit</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/15 hover:bg-white/15 transition-all flex items-center justify-between gap-4">
+                    <div class="flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-white/15 text-white flex items-center justify-center shrink-0">
+                            <i data-lucide="timer" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white uppercase tracking-wide text-sm">Extra Time (Group)</h3>
+                            <p class="text-xs text-balada-200 mt-0.5">Khusus Paket Group</p>
+                        </div>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <span class="font-black text-lg text-white">IDR 120K</span>
+                        <p class="text-[11px] text-balada-200">/ 30 Menit</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/15 hover:bg-white/15 transition-all flex items-center justify-between gap-4">
+                    <div class="flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-white/15 text-white flex items-center justify-center shrink-0">
+                            <i data-lucide="wand-2" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white uppercase tracking-wide text-sm">Extra Edit</h3>
+                            <p class="text-xs text-balada-200 mt-0.5">Tambahan Foto Edit</p>
+                        </div>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <span class="font-black text-lg text-white">IDR 30K</span>
+                        <p class="text-[11px] text-balada-200">/ 10 Foto</p>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/15 hover:bg-white/15 transition-all flex items-center justify-between gap-4 sm:col-span-2">
+                    <div class="flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-white/15 text-white flex items-center justify-center shrink-0">
+                            <i data-lucide="zap" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white uppercase tracking-wide text-sm">Edit Same Day</h3>
+                            <p class="text-xs text-balada-200 mt-0.5">Layanan Edit Cepat 1x24 Jam</p>
+                        </div>
+                    </div>
+                    <div class="text-right shrink-0">
+                        <span class="font-black text-lg text-white">IDR 100K</span>
+                        <p class="text-[11px] text-balada-200">/ 10 Foto</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ketentuan & Alur Section -->
+    <section id="ketentuan" class="py-20 bg-black/20 backdrop-blur-sm border-t border-white/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold tracking-[0.25em] text-balada-300 uppercase">Informasi Penting</span>
+                <h2 class="font-black text-3xl sm:text-4xl text-white tracking-tight uppercase mt-2">Pelunasan, File Transfer & Edit</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Poin 1 -->
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-5 sm:p-6 border border-white/15 flex items-start gap-4 hover:bg-white/15 transition-all">
+                    <div class="w-9 h-9 rounded-full bg-white text-balada-950 flex items-center justify-center font-black text-sm shrink-0">
+                        1
+                    </div>
+                    <p class="text-sm sm:text-base text-balada-50 leading-relaxed pt-1">
+                        File original akan dikirim setelah kamu melakukan pelunasan <strong class="text-white font-bold">maksimal H+1</strong>.
+                    </p>
+                </div>
+
+                <!-- Poin 2 -->
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-5 sm:p-6 border border-white/15 flex items-start gap-4 hover:bg-white/15 transition-all">
+                    <div class="w-9 h-9 rounded-full bg-white text-balada-950 flex items-center justify-center font-black text-sm shrink-0">
+                        2
+                    </div>
+                    <p class="text-sm sm:text-base text-balada-50 leading-relaxed pt-1">
+                        Silahkan <strong class="text-white font-bold">download semua filenya</strong> dari Google Drive, karena file tidak akan disimpan secara permanen dan dapat dihapus setelah beberapa waktu.
+                    </p>
+                </div>
+
+                <!-- Poin 3 -->
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-5 sm:p-6 border border-white/15 flex items-start gap-4 hover:bg-white/15 transition-all">
+                    <div class="w-9 h-9 rounded-full bg-white text-balada-950 flex items-center justify-center font-black text-sm shrink-0">
+                        3
+                    </div>
+                    <p class="text-sm sm:text-base text-balada-50 leading-relaxed pt-1">
+                        Lalu pilih foto terbaik menurutmu yang akan diedit setelah link Google Drive kamu terima.
+                    </p>
+                </div>
+
+                <!-- Poin 4 -->
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-5 sm:p-6 border border-white/15 flex items-start gap-4 hover:bg-white/15 transition-all">
+                    <div class="w-9 h-9 rounded-full bg-white text-balada-950 flex items-center justify-center font-black text-sm shrink-0">
+                        4
+                    </div>
+                    <p class="text-sm sm:text-base text-balada-50 leading-relaxed pt-1">
+                        Proses editing foto <strong class="text-white font-bold">3-7 hari kerja</strong> dan video <strong class="text-white font-bold">15 hari kerja</strong>.
+                    </p>
+                </div>
+
+                <!-- Poin 5 -->
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-5 sm:p-6 border border-white/15 flex items-start gap-4 hover:bg-white/15 transition-all">
+                    <div class="w-9 h-9 rounded-full bg-white text-balada-950 flex items-center justify-center font-black text-sm shrink-0">
+                        5
+                    </div>
+                    <p class="text-sm sm:text-base text-balada-50 leading-relaxed pt-1">
+                        Proses editing foto <strong class="text-white font-bold">Same Day Edit 1 x 24 jam</strong> setelah list foto dikirim.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Closing Section -->
+    <footer class="bg-[#140207] text-balada-100 py-16 px-4 sm:px-6 lg:px-8 text-center border-t border-white/10">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="font-black text-3xl sm:text-4xl text-white mb-4 tracking-tight uppercase">
+                TEURIMONG GEUNASEH
+            </h2>
+            <p class="text-balada-200 text-base sm:text-lg mb-8 max-w-md mx-auto leading-relaxed">
+                Mari berhubung dan bercerita di <strong class="text-white font-bold">Balada Cerita</strong>.
+            </p>
+            <button onclick="openBookingModal('Halo Balada Cerita!')" class="inline-flex items-center gap-2.5 bg-white hover:bg-balada-100 text-balada-950 font-bold px-8 py-3.5 rounded-full transition-all shadow-lg hover:scale-105 active:scale-95">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                <span>Hubungi Kami Sekarang</span>
+            </button>
+            <div class="mt-14 pt-8 border-t border-white/10 text-xs text-balada-300/70">
+                &copy; 2026 Balada Cerita — Graduation Balada. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal (Pengganti alert) -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+        <div class="bg-[#2b0712] text-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-white/15 relative animate-fade-in">
+            <button onclick="closeBookingModal()" class="absolute top-5 right-5 text-balada-200 hover:text-white p-1 rounded-full hover:bg-white/10 transition-colors">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="mb-6">
+                <span class="text-[11px] font-bold tracking-widest text-balada-300 uppercase">Reservasi</span>
+                <h3 class="font-black text-2xl text-white uppercase tracking-tight mt-1">Booking Paket</h3>
+                <p class="text-sm text-balada-200 mt-1">Paket dipilih: <strong id="modal-package-name" class="text-white"></strong></p>
+            </div>
+
+            <form onsubmit="handleBookingSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-balada-200 uppercase tracking-wider mb-1.5">Nama Lengkap</label>
+                    <input type="text" id="booking-name" required placeholder="Contoh: Cut Nabila" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-balada-300/60 focus:outline-none focus:ring-2 focus:ring-balada-300 text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-balada-200 uppercase tracking-wider mb-1.5">Tanggal Wisuda / Rencana Sesi</label>
+                    <input type="date" id="booking-date" required class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white focus:outline-none focus:ring-2 focus:ring-balada-300 text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-balada-200 uppercase tracking-wider mb-1.5">Catatan Tambahan (Opsional)</label>
+                    <textarea id="booking-notes" rows="2" placeholder="Lokasi yang diinginkan atau tambahan layanan..." class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-balada-300/60 focus:outline-none focus:ring-2 focus:ring-balada-300 text-sm"></textarea>
+                </div>
+
+                <div class="pt-2 flex flex-col gap-2.5">
+                    <button type="submit" class="w-full bg-white hover:bg-balada-100 text-balada-950 font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2 text-sm uppercase tracking-wider">
+                        <i data-lucide="send" class="w-4 h-4"></i>
+                        <span>Kirim via WhatsApp</span>
+                    </button>
+                    <p id="copy-feedback" class="text-center text-xs text-emerald-300 font-semibold hidden">
+                        Mengarahkan ke WhatsApp Balada Cerita...
+                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Data Paket dari PDF PL BALADA Terbaru.pdf
+        const packagesData = {
+            personal: [
+                {
+                    name: 'Personal A',
+                    price: '550K',
+                    badge: '',
+                    features: [
+                        '1 Graduate',
+                        '60 Minute Session & 1 Location',
+                        '25 Edited Photo',
+                        'Unlimited Shoots',
+                        'All Soft File on Google Drive'
+                    ]
+                },
+                {
+                    name: 'Personal B',
+                    price: '650K',
+                    badge: 'Paling Diminati',
+                    highlight: true,
+                    features: [
+                        '1 Graduate',
+                        '90 Minute Session & 1 Location',
+                        '35 Edited Photo',
+                        'Unlimited Shoots',
+                        'All Soft File on Google Drive'
+                    ]
+                },
+                {
+                    name: 'Personal C',
+                    price: '750K',
+                    badge: '',
+                    features: [
+                        '1 Graduate',
+                        '120 Minute Session & 2 Location',
+                        '50 Edited Photo',
+                        'Unlimited Shoots',
+                        'All Soft File on Google Drive'
+                    ]
+                }
+            ],
+            family: [
+                {
+                    name: 'Essential',
+                    price: '600K',
+                    badge: '',
+                    features: [
+                        '1 Graduate',
+                        '60 Minute Session & 1 Location',
+                        '25 Edited Photo',
+                        'Session with Family & Friend',
+                        'Unlimited Shoots',
+                        'All Soft File on Google Drive'
+                    ]
+                },
+                {
+                    name: 'Signature',
+                    price: '700K',
+                    badge: 'Populer',
+                    highlight: true,
+                    features: [
+                        '1 Graduate',
+                        '90 Minute Session & 1 Location',
+                        '35 Edited Photo',
+                        'Session with Family & Friend',
+                        'Unlimited Shoots',
+                        'All Soft File on Google Drive'
+                    ]
+                },
+                {
+                    name: 'Exclusive',
+                    price: '800K',
+                    badge: '',
+                    features: [
+                        '1 Graduate',
+                        '120 Minute Session & 2 Location',
+                        '50 Edited Photo',
+                        'Session with Family & Friend',
+                        'Unlimited Shoots',
+                        'All Soft File on Google Drive'
+                    ]
+                }
+            ],
+            group: [
+                {
+                    name: 'Group A',
+                    price: '600K',
+                    badge: '',
+                    features: [
+                        'Maximal 6 Graduate',
+                        '60 Minute Session & 1 Location',
+                        '40 Edited Photo',
+                        'Group & Personal Photo Session',
+                        'Unlimited Shoots',
+                        'All Soft File on Google Drive'
+                    ]
+                },
+                {
+                    name: 'Group B',
+                    price: '800K',
+                    badge: 'Rekomendasi',
+                    highlight: true,
+                    features: [
+                        'Maximal 8 Graduate',
+                        '120 Minute Session & 2 Location',
+                        '50 Edited Photo',
+                        'Group & Personal Photo Session',
+                        'Unlimited Shoots',
+                        'All Soft File on Google Drive'
+                    ]
+                }
+            ],
+            video: [
+                {
+                    name: 'Video Grad',
+                    price: '600K',
+                    badge: 'Cinematic',
+                    highlight: true,
+                    features: [
+                        'Include Family Session',
+                        '1 Location',
+                        '60 Minute Video Shooting',
+                        'Video Editing 1 Minute'
+                    ]
+                }
+            ]
+        };
+
+        // Fungsi merender kartu paket berdasarkan kategori
+        function renderPackages(category) {
+            const container = document.getElementById('packages-container');
+            const items = packagesData[category];
+
+            // Penyesuaian grid jika item kurang dari 3
+            if (items.length === 1) {
+                container.className = 'grid grid-cols-1 max-w-md mx-auto gap-6';
+            } else if (items.length === 2) {
+                container.className = 'grid grid-cols-1 md:grid-cols-2 max-w-3xl mx-auto gap-6 lg:gap-8';
+            } else {
+                container.className = 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8';
+            }
+
+            container.innerHTML = items.map(pkg => `
+                <div class="relative flex flex-col rounded-3xl p-7 transition-all duration-300 ${
+                    pkg.highlight 
+                        ? 'bg-white text-balada-950 shadow-2xl scale-[1.01] md:scale-[1.03]' 
+                        : 'bg-white/10 backdrop-blur-md text-white border border-white/15 hover:bg-white/15 hover:border-white/25'
+                }">
+                    ${pkg.badge ? `
+                        <span class="absolute -top-3 left-7 px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest uppercase ${
+                            pkg.highlight ? 'bg-balada-700 text-white' : 'bg-white text-balada-950'
+                        }">
+                            ${pkg.badge}
+                        </span>
+                    ` : ''}
+
+                    <div class="mb-6">
+                        <h3 class="font-extrabold text-xl uppercase tracking-tight ${pkg.highlight ? 'text-balada-950' : 'text-white'}">${pkg.name}</h3>
+                        <div class="mt-3 flex items-baseline gap-1">
+                            <span class="text-xs font-bold ${pkg.highlight ? 'text-balada-600' : 'text-balada-200'}">IDR</span>
+                            <span class="font-black text-4xl tracking-tight ${pkg.highlight ? 'text-balada-950' : 'text-white'}">${pkg.price}</span>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-3.5 mb-8 flex-1 text-sm font-medium">
+                        ${pkg.features.map(feat => `
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 mt-0.5 shrink-0 ${pkg.highlight ? 'text-balada-700' : 'text-balada-300'}"></i>
+                                <span class="${pkg.highlight ? 'text-balada-900' : 'text-balada-100'}">${feat}</span>
+                            </li>
+                        `).join('')}
+                    </ul>
+
+                    <button onclick="openBookingModal('${pkg.name} (IDR ${pkg.price})')" class="w-full py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-all active:scale-95 ${
+                        pkg.highlight 
+                            ? 'bg-balada-900 hover:bg-balada-800 text-white shadow-md' 
+                            : 'bg-white hover:bg-balada-100 text-balada-950'
+                    }">
+                        Pilih Paket Ini
+                    </button>
+                </div>
+            `).join('');
+
+            // Re-inisialisasi ikon Lucide
+            lucide.createIcons();
+        }
+
+        // Fungsi pindah Tab
+        function switchTab(category) {
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.className = 'tab-btn px-6 py-2.5 rounded-full text-sm font-bold uppercase tracking-wider transition-all bg-white/10 text-balada-100 hover:bg-white/20 border border-white/10';
+            });
+            const activeBtn = document.getElementById(`tab-${category}`);
+            activeBtn.className = 'tab-btn px-6 py-2.5 rounded-full text-sm font-bold uppercase tracking-wider transition-all bg-white text-balada-950 shadow-md';
+            
+            renderPackages(category);
+        }
+
+        // Logika Modal Booking
+        let selectedPackageText = '';
+
+        function openBookingModal(packageName) {
+            selectedPackageText = packageName;
+            document.getElementById('modal-package-name').textContent = packageName;
+            document.getElementById('copy-feedback').classList.add('hidden');
+            const modal = document.getElementById('booking-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function handleBookingSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('booking-name').value;
+            const date = document.getElementById('booking-date').value;
+            const notes = document.getElementById('booking-notes').value;
+
+            const message = `Halo Balada Cerita! Saya ingin booking sesi foto/video wisuda:\n\n` +
+                            `• Nama: ${name}\n` +
+                            `• Paket: ${selectedPackageText}\n` +
+                            `• Tanggal: ${date}\n` +
+                            (notes ? `• Catatan: ${notes}\n` : '') +
+                            `\nMohon info ketersediaan jadwalnya. Teurimong Geunaseh!`;
+
+            // Salin ke clipboard sebagai cadangan
+            const tempInput = document.createElement('textarea');
+            tempInput.value = message;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            // Arahkan langsung ke WhatsApp 085373863898
+            const waNumber = '6285373863898';
+            const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+            document.getElementById('copy-feedback').classList.remove('hidden');
+            window.open(waUrl, '_blank');
+        }
+
+        // Logika Slideshow / Kolase Fade In & Fade Out di Hero Card
+        function startHeroSlideshow() {
+            const slides = document.querySelectorAll('.hero-slide');
+            if (slides.length === 0) return;
+            let currentSlide = 0;
+
+            setInterval(() => {
+                // Sembunyikan slide saat ini (fade out)
+                slides[currentSlide].classList.remove('opacity-100');
+                slides[currentSlide].classList.add('opacity-0');
+
+                // Pindah ke slide berikutnya
+                currentSlide = (currentSlide + 1) % slides.length;
+
+                // Tampilkan slide berikutnya (fade in)
+                slides[currentSlide].classList.remove('opacity-0');
+                slides[currentSlide].classList.add('opacity-100');
+            }, 3500); // Berganti setiap 3.5 detik
+        }
+
+        // Inisialisasi saat halaman dimuat
+        window.onload = function() {
+            renderPackages('personal');
+            startHeroSlideshow();
+            lucide.createIcons();
+        };
+    </script>
+</body>
+</html>
